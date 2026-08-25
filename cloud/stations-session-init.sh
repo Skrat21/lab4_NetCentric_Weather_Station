@@ -9,4 +9,6 @@ sudo tailscaled --tun=userspace-networking \
 sleep 2
 sudo tailscale up --accept-routes
 
+bash cloud/kafka-tailscale-forward.sh
+
 echo "Stations session ready. Tailscale IP: $(tailscale ip -4)"
